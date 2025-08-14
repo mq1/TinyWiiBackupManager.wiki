@@ -1,0 +1,1 @@
+I strongly suggest you to read https://wii.hacks.guide/wii-loaders before installing TinyWiiBackupManager
