@@ -4,3 +4,12 @@
 - https://wii.hacks.guide/wii-loaders
 - https://wii.hacks.guide/wii-backups
 - https://wii.hacks.guide/faq#storage-device-faq
+
+---
+
+### Libraries/projects used
+
+❤️ [GameTDB](https://www.gametdb.com/)\
+🦀 [nod](https://github.com/encounter/nod)\
+🪱 [iso2wbfs](https://github.com/mq1/iso2wbfs) (mine)\
+🤖 Microsoft Copilot for the logo
