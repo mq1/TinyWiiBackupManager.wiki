@@ -1,6 +1,6 @@
 ### 💾 Drive formatting
 🌐 https://gbatemp.net/threads/usb-loader-gx-troubleshooting-guide.617564/#drive \
-📚 **TLDR:** MBR Drive, FAT32 Partition, 32KB cluster size (or 64KB if the drive is >64GB)\
+📚 **TLDR:** MBR Drive, FAT32 Partition, 32KB cluster size (or 64KB if the drive is >64GB)
 
 ### ❣️ Useful resources
 - https://wii.hacks.guide/wii-loaders
