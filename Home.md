@@ -14,3 +14,6 @@
 ❤️ [GameTDB](https://www.gametdb.com/)\
 🦀 [nod](https://github.com/encounter/nod)\
 🤖 Microsoft Copilot for the logo
+
+### Advanced
+- The environment variable `TWBM_DISABLE_UPDATES` can be set to disable update checking (useful for packaging)
