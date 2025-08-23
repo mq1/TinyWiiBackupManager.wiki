@@ -2,6 +2,7 @@
 --- | --- | --- | ---
 Free | ✅ | ✅ | ✅
 Open Source | ✅ | ❌  | ✅
+Cross-platform | ✅ | ❌  | ✅
 No dependencies | ✅ | ✅ | ❌ (requires wit)
 Single executable | ✅ | ❌ | 🟡  (requires wit)
 User-friendly | ✅ | ❌ | ❌
