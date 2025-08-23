@@ -11,6 +11,9 @@
 🪱 [iso2wbfs](https://github.com/mq1/iso2wbfs) is the lib/cli version of TinyWiiBackupManager \
 🦀 [nodtool](https://github.com/encounter/nod) is great for power users
 
+### Comparison with other Wii Backup Managers
+➡️ https://github.com/mq1/TinyWiiBackupManager/wiki/Wii-Backup-Manager-GUIs-compared
+
 ### Libraries/projects used
 ❤️ [GameTDB](https://www.gametdb.com/)\
 🦀 [nod](https://github.com/encounter/nod) \
