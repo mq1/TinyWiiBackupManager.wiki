@@ -4,7 +4,7 @@
 **Open Source** | ✅ | ❌  | ✅
 **Cross-platform** | ✅ | ❌  | ✅
 **No dependencies** | ✅ | ✅ | ❌ (requires wit)
-**Single executable** | ✅ | ❌ | 🟡  (requires wit)
+**Single executable** | ✅ | ❌ | ❌  (requires wit)
 **User-friendly** | ✅ | ❌ | ❌
 **RVZ, NKit, etc. input** | ✅ | ❌ | ❌
 **WBFS partition support** | ❌ | ✅ | ✅
