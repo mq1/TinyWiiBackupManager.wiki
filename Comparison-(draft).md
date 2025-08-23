@@ -3,7 +3,7 @@
 Free | ✅ | ✅ | ✅
 Open Source | ✅ | ❌  | ✅
 No dependencies | ✅ | ✅ | ❌ (requires wit)
-Single executable | ✅ | ❌ | ❌ (requires wit)
+Single executable | ✅ | ❌ | 🟡  (requires wit)
 User-friendly | ✅ | ❌ | ❌
 .rvz, .ciso, etc. in input | ✅ | ❌ | ❌
 wbfs partition support | ❌ | ✅ | ✅
