@@ -9,4 +9,4 @@
 **RVZ, NKit, etc. input** | ✅ | ❌ | ❌
 **WBFS partition support** | ❌ | ✅ | ✅
 **Cover art download** | 🚧 | ✅ | ✅
-**Windows dist size (.zip)** | 🪶 6.2 MB | 🪶 7.8 MB | 🪶 12.2 MB
+**Windows dist size (.zip)** | 🪶 5.6 MB | 🪶 7.8 MB | 🪶 12.2 MB
