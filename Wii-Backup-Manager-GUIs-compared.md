@@ -11,3 +11,4 @@
 **RVZ, NKit, etc. input** | ✅ | ❌ | ❌
 **WBFS partition support** | ❌ | ✅ | ✅
 **Cover art download** | ✅ | ✅ | ✅
+**Archive games to PC** | ❌ (planned) | ✅ | ✅
