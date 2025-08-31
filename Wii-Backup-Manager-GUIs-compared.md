@@ -9,6 +9,6 @@
 **Single executable** | ✅ | ❌ | ❌  (requires wit)
 **User-friendly** | ✅ | ❌ | ❌
 **RVZ, NKit, etc. input** | ✅ | ❌ | ❌
-**WBFS partition support** | ❌ | ✅ | ✅
+**WBFS partition support** | ❌ (not planned) | ✅ | ✅
 **Cover art download** | ✅ | ✅ | ✅
 **Archive games to PC** | ❌ (planned) | ✅ | ✅
