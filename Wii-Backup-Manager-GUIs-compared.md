@@ -2,9 +2,9 @@
 --- | --- | --- | ---
 **Free** | ✅ | ✅ | ✅
 **Open Source** | ✅ | ❌  | ✅
-**Windows Build** | ✅ 🪶 (5.6 MB) | ✅ 🪶 (7.8 MB) | ✅ 🪶 (12.2 MB)
-**MacOS Build** | ✅ 🪶 (10.6 MB) | ❌ | ✅ 🗂️ (34.2 MB)
-**Linux Build** | ✅ 🪶 (8.7 MB) | ❌  | ✅ 🗂️ (32.1 MB)
+**Windows Build** | ✅ 🪶 (4.9 MB) | ✅ 🪶 (7.8 MB) | ✅ 🪶 (12.2 MB)
+**MacOS Build** | ✅ 🪶 (9.0 MB) | ❌ | ✅ 🗂️ (34.2 MB)
+**Linux Build** | ✅ 🪶 (7.8 MB) | ❌  | ✅ 🗂️ (32.1 MB)
 **No dependencies** | ✅ | ✅ | ❌ (requires wit)
 **Single executable** | ✅ | ❌ | ❌  (requires wit)
 **User-friendly** | ✅ | ❌ | ❌
