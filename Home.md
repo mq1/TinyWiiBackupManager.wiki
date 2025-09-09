@@ -20,3 +20,4 @@
 
 ### Advanced
 - The environment variable `TWBM_DISABLE_UPDATES` can be set to disable update checking (useful for packaging)
+- Are you a wii homebrew app developer? Claim an avatar! https://github.com/mq1/TinyWiiBackupManager/blob/main/src/gui/devs.rs
