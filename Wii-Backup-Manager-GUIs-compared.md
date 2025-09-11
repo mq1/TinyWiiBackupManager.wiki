@@ -11,4 +11,7 @@
 **RVZ, NKit, etc. input** | ✅ | ❌ | ❌
 **WBFS partition support** | ❌ (not planned) | ✅ | ✅
 **Cover art download** | ✅ | ✅ | ✅
-**Archive games to PC** | ✅ | ✅ | ✅
+**Archive games to RVZ** | ✅ | ❌ | ❌
+**Manage apps** | ✅ | ❌ | ❌
+**Open Shop Channel** | ✅ | ❌ | ❌
+**Wiiload** | ✅ | ❌ | ❌
