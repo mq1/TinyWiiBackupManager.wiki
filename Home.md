@@ -10,9 +10,6 @@
 ### Don't like GUIs?
 🦀 [nodtool](https://github.com/encounter/nod) is great for power users
 
-### Comparison with other Wii Backup Managers
-➡️ https://github.com/mq1/TinyWiiBackupManager/wiki/Wii-Backup-Manager-GUIs-compared
-
 ### Libraries/projects used
 ❤️ [GameTDB](https://www.gametdb.com/)\
 🦀 [nod](https://github.com/encounter/nod) \
@@ -20,4 +17,5 @@
 
 ### Advanced
 - The environment variable `TWBM_DISABLE_UPDATES` can be set to disable update checking (useful for packaging)
+- You can launch twbm directly with `./twbm-path <mount_point>` to open directly the base drive/directory
 - Are you a wii homebrew app developer? Claim an avatar! https://github.com/mq1/TinyWiiBackupManager/blob/main/src/gui/devs.rs
