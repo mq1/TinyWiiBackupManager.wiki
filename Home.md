@@ -2,6 +2,9 @@
 🌐 https://gbatemp.net/threads/usb-loader-gx-troubleshooting-guide.617564/#drive \
 📚 **TLDR:** MBR Drive, FAT32 Partition, 32KB cluster size (or 64KB if the drive is >64GB)
 
+### ❗ Troubleshooting
+- `i/o error`: TWBM can be run as administrator to avoid permission issues
+
 ### ❣️ Useful resources
 - https://wii.hacks.guide/wii-loaders
 - https://wii.hacks.guide/wii-backups
