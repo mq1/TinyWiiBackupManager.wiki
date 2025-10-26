@@ -1,6 +1,5 @@
 ### 💾 Drive formatting
-🌐 https://gbatemp.net/threads/usb-loader-gx-troubleshooting-guide.617564/#drive \
-📚 **TLDR:** MBR Drive, FAT32 Partition, 32KB cluster size (or 64KB if the drive is >64GB)
+🌐 https://gbatemp.net/threads/usb-loader-gx-troubleshooting-guide.617564/#fs
 
 ### ❗ Troubleshooting
 - `i/o error`: TWBM can be run as administrator to avoid permission issues
@@ -8,7 +7,6 @@
 ### ❣️ Useful resources
 - https://wii.hacks.guide/wii-loaders
 - https://wii.hacks.guide/wii-backups
-- https://wii.hacks.guide/faq#storage-device-faq
 
 ### Don't like GUIs?
 🦀 [nodtool](https://github.com/encounter/nod) is great for power users
