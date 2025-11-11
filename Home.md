@@ -3,7 +3,7 @@
 
 ### ❗ Troubleshooting
 - `i/o error` → TWBM can be run as administrator to avoid permission issues
-- `GameCube games converted with TWBM <= v4.3.1 don't boot` → run the path normalization tool once
+- `GameCube games converted with TWBM < v4.3.2 don't boot` → run the path normalization tool once
 
 ### ❣️ Useful resources
 - https://wii.hacks.guide/wii-loaders
