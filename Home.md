@@ -1,4 +1,4 @@
-### 💾 Drive formatting
+### 💾  Drive formatting
 - https://gbatemp.net/threads/usb-loader-gx-troubleshooting-guide.617564/#fs
 
 ### ❗ Troubleshooting
