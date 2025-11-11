@@ -2,7 +2,8 @@
 🌐 https://gbatemp.net/threads/usb-loader-gx-troubleshooting-guide.617564/#fs
 
 ### ❗ Troubleshooting
-- `i/o error`: TWBM can be run as administrator to avoid permission issues
+- `i/o error` → TWBM can be run as administrator to avoid permission issues
+- `GameCube games converted with TWBM <= v4.3.1 don't boot` → run the path normalization tool once
 
 ### ❣️ Useful resources
 - https://wii.hacks.guide/wii-loaders
