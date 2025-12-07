@@ -4,6 +4,7 @@
 ### ❗ Troubleshooting
 - `i/o error` → TWBM can be run as administrator to avoid permission issues
 - `GameCube games converted with TWBM < v4.3.2 don't boot` → run the path normalization tool once
+- `Can't run as root on linux (no dialogs)` → install the zenity package with your package manager
 
 ### ❣️ Useful resources
 - https://wii.hacks.guide/wii-loaders
