@@ -49,6 +49,16 @@
   📄 https://github.com/algesten/ureq/blob/main/LICENSE-MIT \
   📄 https://github.com/algesten/ureq/blob/main/LICENSE-APACHE
 
+- **serde**\
+  🔗 https://github.com/serde-rs/serde \
+  📄 https://github.com/serde-rs/serde/blob/master/LICENSE-MIT \
+  📄 https://github.com/serde-rs/serde/blob/master/LICENSE-APACHE
+
+- **serde_json**\
+  🔗 https://github.com/serde-rs/json \
+  📄 https://github.com/serde-rs/json/blob/master/LICENSE-MIT \
+  📄 https://github.com/serde-rs/json/blob/master/LICENSE-APACHE
+
 ## ⬆️ Distrubution
 
 - **winresource**\
