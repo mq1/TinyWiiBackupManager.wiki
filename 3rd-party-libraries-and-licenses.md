@@ -1,5 +1,9 @@
+## Services
+
 - **GameTDB**\
   🔗 https://www.gametdb.com
+
+## GUI
 
 - **egui**\
   🔗 https://github.com/emilk/egui \
@@ -14,6 +18,10 @@
   🔗 https://github.com/amperl/egui-phosphor \
   📄 https://github.com/amPerl/egui-phosphor/blob/main/LICENSE-MIT \
   📄 https://github.com/amPerl/egui-phosphor/blob/main/LICENSE-APACHE
+
+- **Phosphor Icons**\
+  🔗 https://phosphoricons.com \
+  📄 https://github.com/phosphor-icons/homepage/blob/master/LICENSE
 
 - **image-rs**\
   🔗 https://github.com/image-rs/image \
