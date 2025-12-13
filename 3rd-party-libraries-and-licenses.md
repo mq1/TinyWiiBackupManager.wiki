@@ -1,9 +1,9 @@
-## Services
+## 🌐 Services
 
 - **GameTDB**\
   🔗 https://www.gametdb.com
 
-## GUI
+## 🎨 GUI
 
 - **Phosphor Icons**\
   🔗 https://phosphoricons.com \
@@ -12,7 +12,7 @@
 - **Manrope Font**\
   🔗 https://www.shimmer.cloud/manrope
 
-## Libraries (Rust)
+## 📦 Libraries (Rust)
 
 - **egui**\
   🔗 https://github.com/emilk/egui \
@@ -37,7 +37,7 @@
   🔗 https://github.com/PolyMeilex/rfd \
   📄 https://github.com/PolyMeilex/rfd/blob/master/LICENSE
 
-## Distrubution
+## ⬆️ Distrubution
 
 - **winresource**\
   🔗 https://github.com/BenjaminRi/winresource \
