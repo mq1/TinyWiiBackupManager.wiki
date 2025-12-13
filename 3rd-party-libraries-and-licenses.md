@@ -64,3 +64,7 @@ TODO
 - **linuxdeploy**\
   🔗 https://github.com/linuxdeploy/linuxdeploy \
   📄 https://github.com/linuxdeploy/linuxdeploy/blob/master/LICENSE.txt
+
+- **NSIS**\
+  🔗 https://nsis.sourceforge.io/Main_Page \
+  📄 https://nsis.sourceforge.io/License
