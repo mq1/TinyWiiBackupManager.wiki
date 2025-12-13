@@ -35,11 +35,6 @@
   📄 https://github.com/amPerl/egui-phosphor/blob/main/LICENSE-MIT \
   📄 https://github.com/amPerl/egui-phosphor/blob/main/LICENSE-APACHE
 
-- **image-rs**\
-  🔗 https://github.com/image-rs/image \
-  📄 https://github.com/image-rs/image/blob/main/LICENSE-MIT \
-  📄 https://github.com/image-rs/image/blob/main/LICENSE-APACHE
-
 - **Rusty File Dialog**\
   🔗 https://github.com/PolyMeilex/rfd \
   📄 https://github.com/PolyMeilex/rfd/blob/master/LICENSE
