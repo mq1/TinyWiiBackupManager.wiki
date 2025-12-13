@@ -1,14 +1,12 @@
-- **GameTDB**\
-  https://www.gametdb.com
+- **GameTDB** → https://www.gametdb.com
 
-- **egui**\
-  https://github.com/emilk/egui \
-  https://github.com/emilk/egui/blob/main/LICENSE-MIT, https://github.com/emilk/egui/blob/main/LICENSE-APACHE
+- **egui** → https://github.com/emilk/egui \
+  https://github.com/emilk/egui/blob/main/LICENSE-MIT \
+  https://github.com/emilk/egui/blob/main/LICENSE-APACHE
 
-- **egui-toast**\
-  https://github.com/urholaukkarinen/egui-toast \
+- **egui-toast** → https://github.com/urholaukkarinen/egui-toast \
   https://github.com/urholaukkarinen/egui-toast/blob/main/LICENSE-MIT
 
-- **egui-phosphor**\
-  https://github.com/amperl/egui-phosphor \
-  https://github.com/amPerl/egui-phosphor/blob/main/LICENSE-MIT, https://github.com/amPerl/egui-phosphor/blob/main/LICENSE-APACHE
+- **egui-phosphor** → https://github.com/amperl/egui-phosphor \
+  https://github.com/amPerl/egui-phosphor/blob/main/LICENSE-MIT \
+  https://github.com/amPerl/egui-phosphor/blob/main/LICENSE-APACHE
