@@ -31,3 +31,14 @@
 - **Rusty File Dialog**\
   🔗 https://github.com/PolyMeilex/rfd \
   📄 https://github.com/PolyMeilex/rfd/blob/master/LICENSE
+
+## Libraries
+
+TODO
+
+## Distrubution 
+
+- **cargo-packager**
+  🔗 https://github.com/crabnebula-dev/cargo-packager \
+  📄 https://github.com/crabnebula-dev/cargo-packager/blob/main/LICENSE_MIT \
+  📄 https://github.com/crabnebula-dev/cargo-packager/blob/main/LICENSE_APACHE-2.0
