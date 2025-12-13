@@ -5,6 +5,15 @@
 
 ## GUI
 
+- **Phosphor Icons**\
+  🔗 https://phosphoricons.com \
+  📄 https://github.com/phosphor-icons/homepage/blob/master/LICENSE
+
+- **Manrope Font**\
+  🔗 https://www.shimmer.cloud/manrope
+
+## Libraries (Rust)
+
 - **egui**\
   🔗 https://github.com/emilk/egui \
   📄 https://github.com/emilk/egui/blob/main/LICENSE-MIT \
@@ -19,10 +28,6 @@
   📄 https://github.com/amPerl/egui-phosphor/blob/main/LICENSE-MIT \
   📄 https://github.com/amPerl/egui-phosphor/blob/main/LICENSE-APACHE
 
-- **Phosphor Icons**\
-  🔗 https://phosphoricons.com \
-  📄 https://github.com/phosphor-icons/homepage/blob/master/LICENSE
-
 - **image-rs**\
   🔗 https://github.com/image-rs/image \
   📄 https://github.com/image-rs/image/blob/main/LICENSE-MIT \
@@ -31,10 +36,6 @@
 - **Rusty File Dialog**\
   🔗 https://github.com/PolyMeilex/rfd \
   📄 https://github.com/PolyMeilex/rfd/blob/master/LICENSE
-
-## Misc. Libraries
-
-TODO
 
 ## Distrubution
 
