@@ -32,11 +32,15 @@
   🔗 https://github.com/PolyMeilex/rfd \
   📄 https://github.com/PolyMeilex/rfd/blob/master/LICENSE
 
-## Libraries
+## Misc. Libraries
 
 TODO
 
-## Distrubution 
+## Distrubution
+
+- **winresource**\
+  🔗 https://github.com/BenjaminRi/winresource \
+  📄 https://github.com/BenjaminRi/winresource/blob/master/LICENSE
 
 - **cargo-packager**\
   🔗 https://github.com/crabnebula-dev/cargo-packager \
