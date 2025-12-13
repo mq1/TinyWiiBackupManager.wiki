@@ -38,7 +38,15 @@ TODO
 
 ## Distrubution 
 
-- **cargo-packager**
+- **cargo-packager**\
   🔗 https://github.com/crabnebula-dev/cargo-packager \
   📄 https://github.com/crabnebula-dev/cargo-packager/blob/main/LICENSE_MIT \
   📄 https://github.com/crabnebula-dev/cargo-packager/blob/main/LICENSE_APACHE-2.0
+
+- **node-appdmg**\
+  🔗 https://github.com/LinusU/node-appdmg \
+  📄 https://github.com/LinusU/node-appdmg/blob/master/LICENSE
+
+- **create-dmg**\
+  🔗 https://github.com/sindresorhus/create-dmg \
+  📄 https://github.com/sindresorhus/create-dmg/blob/main/license
