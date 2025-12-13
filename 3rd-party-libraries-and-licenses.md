@@ -42,6 +42,11 @@
   🔗 https://github.com/PolyMeilex/rfd \
   📄 https://github.com/PolyMeilex/rfd/blob/master/LICENSE
 
+- **Crossbeam**\
+  🔗 https://github.com/crossbeam-rs/crossbeam \
+  📄 https://github.com/crossbeam-rs/crossbeam/blob/master/LICENSE-MIT \
+  📄 https://github.com/crossbeam-rs/crossbeam/blob/master/LICENSE-APACHE
+
 ## ⬆️ Distrubution
 
 - **winresource**\
