@@ -14,3 +14,8 @@
   🔗 https://github.com/amperl/egui-phosphor \
   📄 https://github.com/amPerl/egui-phosphor/blob/main/LICENSE-MIT \
   📄 https://github.com/amPerl/egui-phosphor/blob/main/LICENSE-APACHE
+
+- **image-rs**\
+  🔗 https://github.com/image-rs/image \
+  📄 https://github.com/image-rs/image/blob/main/LICENSE-MIT \
+  📄 https://github.com/image-rs/image/blob/main/LICENSE-APACHE
