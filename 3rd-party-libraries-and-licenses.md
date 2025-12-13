@@ -1,4 +1,4 @@
-🚧 WIP
+🚧 WIP (still incomplete)
 
 ## 🌐 Services
 
@@ -43,6 +43,11 @@
   🔗 https://github.com/crossbeam-rs/crossbeam \
   📄 https://github.com/crossbeam-rs/crossbeam/blob/master/LICENSE-MIT \
   📄 https://github.com/crossbeam-rs/crossbeam/blob/master/LICENSE-APACHE
+
+- **ureq**\
+  🔗 https://github.com/algesten/ureq \
+  📄 https://github.com/algesten/ureq/blob/main/LICENSE-MIT \
+  📄 https://github.com/algesten/ureq/blob/main/LICENSE-APACHE
 
 ## ⬆️ Distrubution
 
