@@ -10,7 +10,7 @@
   🔗 https://github.com/urholaukkarinen/egui-toast \
   📄 https://github.com/urholaukkarinen/egui-toast/blob/main/LICENSE-MIT
 
-- **egui-phosphor**
+- **egui-phosphor**\
   🔗 https://github.com/amperl/egui-phosphor \
   📄 https://github.com/amPerl/egui-phosphor/blob/main/LICENSE-MIT \
   📄 https://github.com/amPerl/egui-phosphor/blob/main/LICENSE-APACHE
