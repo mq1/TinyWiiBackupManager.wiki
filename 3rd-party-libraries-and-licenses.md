@@ -14,6 +14,11 @@
 
 ## 📦 Libraries (Rust)
 
+- **nod**\
+  🔗 https://github.com/encounter/nod \
+  📄 https://github.com/encounter/nod/blob/main/LICENSE-MIT \
+  📄 https://github.com/encounter/nod/blob/main/LICENSE-APACHE
+
 - **egui**\
   🔗 https://github.com/emilk/egui \
   📄 https://github.com/emilk/egui/blob/main/LICENSE-MIT \
