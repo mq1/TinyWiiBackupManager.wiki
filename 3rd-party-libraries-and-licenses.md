@@ -50,3 +50,7 @@ TODO
 - **create-dmg**\
   🔗 https://github.com/sindresorhus/create-dmg \
   📄 https://github.com/sindresorhus/create-dmg/blob/main/license
+
+- **linuxdeploy**\
+  🔗 https://github.com/linuxdeploy/linuxdeploy \
+  📄 https://github.com/linuxdeploy/linuxdeploy/blob/master/LICENSE.txt
