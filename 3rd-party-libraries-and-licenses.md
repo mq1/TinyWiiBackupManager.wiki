@@ -42,6 +42,12 @@ TODO
   🔗 https://github.com/BenjaminRi/winresource \
   📄 https://github.com/BenjaminRi/winresource/blob/master/LICENSE
 
+- **static_vcruntime**\
+  🔗 https://github.com/chrisdenton/static_vcruntime \
+  📄 https://github.com/ChrisDenton/static_vcruntime/blob/main/LICENSE-MIT \
+  📄 https://github.com/ChrisDenton/static_vcruntime/blob/main/LICENSE-APACHE \
+  📄 https://github.com/ChrisDenton/static_vcruntime/blob/main/LICENSE-ZLIB
+
 - **cargo-packager**\
   🔗 https://github.com/crabnebula-dev/cargo-packager \
   📄 https://github.com/crabnebula-dev/cargo-packager/blob/main/LICENSE_MIT \
