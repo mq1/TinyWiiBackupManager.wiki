@@ -1,5 +1,3 @@
-🚧 WIP (still incomplete)
-
 ## 🌐 Services
 
 - **GameTDB**\
@@ -127,6 +125,36 @@
 - **capitalize**\
   🔗 https://github.com/jhg/capitalize-rs \
   📄 https://github.com/jhg/capitalize-rs/blob/main/LICENSE
+
+- **log**\
+  🔗 https://github.com/rust-lang/log \
+  📄 https://github.com/rust-lang/log/blob/master/LICENSE-MIT \
+  📄 https://github.com/rust-lang/log/blob/master/LICENSE-APACHE
+
+- **env_logger**\
+  🔗 https://github.com/rust-cli/env_logger \
+  📄 https://github.com/rust-cli/env_logger/blob/main/LICENSE-MIT \
+  📄 https://github.com/rust-cli/env_logger/blob/main/LICENSE-APACHE
+
+- **walkdir**\
+  🔗 https://github.com/BurntSushi/walkdir \
+  📄 https://github.com/BurntSushi/walkdir/blob/master/LICENSE-MIT \
+  📄 https://github.com/BurntSushi/walkdir/blob/master/UNLICENSE
+
+- **itertools**\
+  🔗 https://github.com/rust-itertools/itertools \
+  📄 https://github.com/rust-itertools/itertools/blob/master/LICENSE-MIT \
+  📄 https://github.com/rust-itertools/itertools/blob/master/LICENSE-APACHE
+
+- **smallvec**\
+  🔗 https://github.com/servo/rust-smallvec \
+  📄 https://github.com/servo/rust-smallvec/blob/v2/LICENSE-MIT \
+  📄 https://github.com/servo/rust-smallvec/blob/v2/LICENSE-APACHE
+
+- **time**\
+  🔗 https://github.com/time-rs/time \
+  📄 https://github.com/time-rs/time/blob/main/LICENSE-MIT \
+  📄 https://github.com/time-rs/time/blob/main/LICENSE-Apache
 
 ## ⬆️ Distrubution
 
