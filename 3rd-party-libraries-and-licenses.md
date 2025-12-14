@@ -102,9 +102,23 @@
   📄 https://github.com/Stebalien/tempfile/blob/master/LICENSE-APACHE
 
 - **num_cpus**\
-  🔗 https://github.com/seanmonstar/num_cpus
+  🔗 https://github.com/seanmonstar/num_cpus \
   📄 https://github.com/seanmonstar/num_cpus/blob/master/LICENSE-MIT \
   📄 https://github.com/seanmonstar/num_cpus/blob/master/LICENSE-APACHE
+
+- **semver**\
+  🔗 https://github.com/dtolnay/semver \
+  📄 https://github.com/dtolnay/semver/blob/master/LICENSE-MIT \
+  📄 https://github.com/dtolnay/semver/blob/master/LICENSE-APACHE
+
+- **path-slash**\
+  🔗 https://github.com/rhysd/path-slash \
+  📄 https://github.com/rhysd/path-slash/blob/master/LICENSE.txt
+
+- **hex**\
+  🔗 https://github.com/KokaKiwi/rust-hex \
+  📄 https://github.com/KokaKiwi/rust-hex/blob/main/LICENSE-MIT \
+  📄 https://github.com/KokaKiwi/rust-hex/blob/main/LICENSE-APACHE
 
 ## ⬆️ Distrubution
 
