@@ -59,6 +59,11 @@
   📄 https://github.com/serde-rs/json/blob/master/LICENSE-MIT \
   📄 https://github.com/serde-rs/json/blob/master/LICENSE-APACHE
 
+- **directories-rs**
+  🔗 https://codeberg.org/dirs/directories-rs \
+  📄 https://codeberg.org/dirs/directories-rs/src/branch/main/LICENSE-MIT \
+  📄 https://codeberg.org/dirs/directories-rs/src/branch/main/LICENSE-APACHE
+
 ## ⬆️ Distrubution
 
 - **winresource**\
