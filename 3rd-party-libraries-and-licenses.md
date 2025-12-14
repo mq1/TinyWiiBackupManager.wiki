@@ -120,6 +120,14 @@
   📄 https://github.com/KokaKiwi/rust-hex/blob/main/LICENSE-MIT \
   📄 https://github.com/KokaKiwi/rust-hex/blob/main/LICENSE-APACHE
 
+- **sanitize-filename**\
+  🔗 https://github.com/kardeiz/sanitize-filename \
+  📄 https://github.com/kardeiz/sanitize-filename/blob/master/LICENSE
+
+- **capitalize**\
+  🔗 https://github.com/jhg/capitalize-rs \
+  📄 https://github.com/jhg/capitalize-rs/blob/main/LICENSE
+
 ## ⬆️ Distrubution
 
 - **winresource**\
