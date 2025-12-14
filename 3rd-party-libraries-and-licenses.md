@@ -9,7 +9,7 @@
   🔗 https://phosphoricons.com \
   📄 https://github.com/phosphor-icons/homepage/blob/master/LICENSE
 
-- **Manrope Font**\
+- **Manrope V5 by Mikhail Sharanda**\
   🔗 https://www.shimmer.cloud/manrope
 
 - **Microsoft Copilot** (for the logo)\
