@@ -69,6 +69,10 @@
   📄 https://github.com/dtolnay/anyhow/blob/master/LICENSE-MIT \
   📄 https://github.com/dtolnay/anyhow/blob/master/LICENSE-APACHE
 
+- **fs_extra \
+  🔗 https://github.com/webdesus/fs_extra \
+  📄 https://github.com/webdesus/fs_extra/blob/master/LICENSE
+
 ## ⬆️ Distrubution
 
 - **winresource**\
