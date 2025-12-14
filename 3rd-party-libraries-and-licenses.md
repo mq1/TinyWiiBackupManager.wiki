@@ -64,14 +64,26 @@
   📄 https://codeberg.org/dirs/directories-rs/src/branch/main/LICENSE-MIT \
   📄 https://codeberg.org/dirs/directories-rs/src/branch/main/LICENSE-APACHE
 
-- **anyhow** \
+- **anyhow**\
   🔗 https://github.com/dtolnay/anyhow \
   📄 https://github.com/dtolnay/anyhow/blob/master/LICENSE-MIT \
   📄 https://github.com/dtolnay/anyhow/blob/master/LICENSE-APACHE
 
-- **fs_extra \
+- **fs_extra**\
   🔗 https://github.com/webdesus/fs_extra \
   📄 https://github.com/webdesus/fs_extra/blob/master/LICENSE
+
+- **prettysize-rs**\
+  🔗 https://github.com/neosmart/prettysize-rs \
+  📄 https://github.com/neosmart/prettysize-rs/blob/master/LICENSE
+
+- **zip**\
+  🔗 https://github.com/zip-rs/zip2 \
+  📄 https://github.com/zip-rs/zip2/blob/master/LICENSE
+
+- **quick-xml**\
+  🔗 https://github.com/tafia/quick-xml \
+  📄 https://github.com/tafia/quick-xml/blob/master/LICENSE-MIT.md
 
 ## ⬆️ Distrubution
 
