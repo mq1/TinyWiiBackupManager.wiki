@@ -14,6 +14,9 @@
 - **Manrope Font**\
   🔗 https://www.shimmer.cloud/manrope
 
+- **Microsoft Copilot** (for the logo)\
+  🔗 https://copilot.microsoft.com
+
 ## 📦 Libraries (Rust)
 
 - **nod**\
@@ -84,6 +87,24 @@
 - **quick-xml**\
   🔗 https://github.com/tafia/quick-xml \
   📄 https://github.com/tafia/quick-xml/blob/master/LICENSE-MIT.md
+
+- **sysinfo**\
+  🔗 https://github.com/GuillaumeGomez/sysinfo \
+  📄 https://github.com/GuillaumeGomez/sysinfo/blob/main/LICENSE
+
+- **open-rs**\
+  🔗 https://github.com/Byron/open-rs \
+  📄 https://github.com/Byron/open-rs/blob/main/LICENSE.md
+
+- **tempfile**\
+  🔗 https://github.com/Stebalien/tempfile \
+  📄 https://github.com/Stebalien/tempfile/blob/master/LICENSE-MIT \
+  📄 https://github.com/Stebalien/tempfile/blob/master/LICENSE-APACHE
+
+- **num_cpus**\
+  🔗 https://github.com/seanmonstar/num_cpus
+  📄 https://github.com/seanmonstar/num_cpus/blob/master/LICENSE-MIT \
+  📄 https://github.com/seanmonstar/num_cpus/blob/master/LICENSE-APACHE
 
 ## ⬆️ Distrubution
 
