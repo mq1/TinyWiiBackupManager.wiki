@@ -10,14 +10,6 @@
 - https://wii.hacks.guide/wii-loaders
 - https://wii.hacks.guide/wii-backups
 
-### 🦀 Don't like GUIs?
-- [nodtool](https://github.com/encounter/nod) is great for power users
-
-### 🔧 Libraries/projects used
-- [GameTDB](https://www.gametdb.com/)
-- [nod](https://github.com/encounter/nod)
-- Microsoft Copilot for the logo
-
 ### 🧑‍💻 Advanced
 - The environment variable `TWBM_DISABLE_UPDATES=1` can be set to disable update checking (useful for packaging)
 - The environment variable `TWBM_ZOOM=1` can be set to show zoom buttons (useful for debugging)
