@@ -19,7 +19,7 @@
 - Microsoft Copilot for the logo
 
 ### 🧑‍💻 Advanced
-- The environment variable `TWBM_DISABLE_UPDATES` can be set to disable update checking (useful for packaging)
-- The environment variable `TWBM_ZOOM` can be set to show zoom buttons (useful for debugging)
+- The environment variable `TWBM_DISABLE_UPDATES=1` can be set to disable update checking (useful for packaging)
+- The environment variable `TWBM_ZOOM=1` can be set to show zoom buttons (useful for debugging)
 - You can launch twbm directly with `./twbm-path <mount_point>` to open directly the base drive/directory
 - Are you a wii homebrew app developer? Claim an avatar! https://github.com/mq1/TinyWiiBackupManager/blob/main/src/ui/developers.rs
