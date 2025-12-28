@@ -36,9 +36,9 @@
   📄 https://github.com/amPerl/egui-phosphor/blob/main/LICENSE-MIT \
   📄 https://github.com/amPerl/egui-phosphor/blob/main/LICENSE-APACHE
 
-- **Rusty File Dialog**\
-  🔗 https://github.com/PolyMeilex/rfd \
-  📄 https://github.com/PolyMeilex/rfd/blob/master/LICENSE
+- **native-dialog**\
+  🔗 https://github.com/native-dialog-rs/native-dialog-rs \
+  📄 https://github.com/native-dialog-rs/native-dialog-rs/blob/main/LICENSE
 
 - **Crossbeam**\
   🔗 https://github.com/crossbeam-rs/crossbeam \
