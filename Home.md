@@ -17,4 +17,4 @@
 
 - You can rename the TWBM executable to anything containing the "portable" string, like "TinyWiiBackupManager-portable.exe", and the app data will be saved in a folder next to the executable
 - The environment variable `TWBM_DISABLE_UPDATES=1` can be set to disable update checking (useful for packaging)
-- Are you a wii homebrew app developer? Claim an avatar! https://github.com/mq1/TinyWiiBackupManager/blob/main/src/ui/developers.rs
+- Are you a wii homebrew app developer? Claim an avatar! https://github.com/mq1/TinyWiiBackupManager/blob/main/src/ui/components/developers.rs
