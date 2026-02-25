@@ -6,7 +6,6 @@
 
 - **i/o error** → TWBM can be run as administrator to avoid permission issues
 - **GameCube games converted with TWBM < v4.3.2 don't boot** → run the path normalization tool once
-- **Some error about wgpu on linux** → set WGPU_BACKEND=gl (this breaks wgpu and enables the cpu fallback)
 
 ### ❣️ Useful resources
 
